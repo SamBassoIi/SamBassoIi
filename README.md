@@ -1,5 +1,3 @@
-### Samuel Bassoli
-
 <p align="center">
-  <img src="./assets/engenharia.svg" alt="Diagnóstico de Engenharia" width="640" />
+  <img src="./assets/solar-system.svg" alt="Sistema Solar" width="100%" />
 </p>

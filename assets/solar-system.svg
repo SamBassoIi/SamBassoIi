@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="100%" role="img" aria-label="Sistema Solar">
+  <defs>
+    <radialGradient id="space-bg" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#111827" />
+      <stop offset="55%" stop-color="#0b101b" />
+      <stop offset="100%" stop-color="#0d1117" />
+    </radialGradient>
+
+    <radialGradient id="sun-core" cx="42%" cy="40%" r="58%">
+      <stop offset="0%" stop-color="#fffbeb" />
+      <stop offset="35%" stop-color="#fde047" />
+      <stop offset="75%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </radialGradient>
+
+    <radialGradient id="sun-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.45" />
+      <stop offset="55%" stop-color="#f59e0b" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="earth-grad" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#60a5fa" />
+      <stop offset="60%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#1e3a8a" />
+    </radialGradient>
+
+    <linearGradient id="jupiter-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d6a77a" />
+      <stop offset="22%" stop-color="#e9cfb0" />
+      <stop offset="40%" stop-color="#b97a4b" />
+      <stop offset="58%" stop-color="#edd6ba" />
+      <stop offset="76%" stop-color="#c48354" />
+      <stop offset="100%" stop-color="#8f5b38" />
+    </linearGradient>
+
+    <radialGradient id="saturn-grad" cx="38%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#f3e1b6" />
+      <stop offset="65%" stop-color="#d4b475" />
+      <stop offset="100%" stop-color="#9b7f4a" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0.5" y="0.5" width="1199" height="759" rx="12" fill="url(#space-bg)" stroke="#21262d" stroke-width="1" />
+
+  <!-- Subtle Starfield -->
+  <g fill="#e6edf3">
+    <circle cx="84" cy="72" r="1.1" opacity="0.6"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="4.2s" repeatCount="indefinite" /></circle>
+    <circle cx="152" cy="148" r="0.8" opacity="0.4" />
+    <circle cx="215" cy="58" r="1.3" opacity="0.7"><animate attributeName="opacity" values="0.7;0.2;0.7" dur="5.6s" repeatCount="indefinite" /></circle>
+    <circle cx="310" cy="112" r="0.9" opacity="0.5" />
+    <circle cx="420" cy="44" r="1.0" opacity="0.65" />
+    <circle cx="518" cy="78" r="0.8" opacity="0.35" />
+    <circle cx="695" cy="52" r="1.2" opacity="0.75"><animate attributeName="opacity" values="0.3;0.9;0.3" dur="3.8s" repeatCount="indefinite" /></circle>
+    <circle cx="812" cy="96" r="0.9" opacity="0.45" />
+    <circle cx="910" cy="48" r="1.1" opacity="0.6" />
+    <circle cx="1028" cy="84" r="1.4" opacity="0.7"><animate attributeName="opacity" values="0.8;0.25;0.8" dur="6.1s" repeatCount="indefinite" /></circle>
+    <circle cx="1124" cy="126" r="0.9" opacity="0.5" />
+    <circle cx="68" cy="240" r="0.9" opacity="0.45" />
+    <circle cx="136" cy="342" r="1.2" opacity="0.65"><animate attributeName="opacity" values="0.25;0.8;0.25" dur="4.9s" repeatCount="indefinite" /></circle>
+    <circle cx="92" cy="468" r="0.8" opacity="0.4" />
+    <circle cx="176" cy="592" r="1.3" opacity="0.7"><animate attributeName="opacity" values="0.7;0.2;0.7" dur="5.2s" repeatCount="indefinite" /></circle>
+    <circle cx="72" cy="680" r="1.0" opacity="0.55" />
+    <circle cx="264" cy="672" r="0.9" opacity="0.45" />
+    <circle cx="388" cy="712" r="1.2" opacity="0.6" />
+    <circle cx="520" cy="706" r="0.8" opacity="0.35" />
+    <circle cx="712" cy="718" r="1.1" opacity="0.7"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="4.7s" repeatCount="indefinite" /></circle>
+    <circle cx="868" cy="696" r="0.9" opacity="0.5" />
+    <circle cx="994" cy="648" r="1.3" opacity="0.75"><animate attributeName="opacity" values="0.75;0.25;0.75" dur="5.9s" repeatCount="indefinite" /></circle>
+    <circle cx="1116" cy="688" r="1.0" opacity="0.55" />
+    <circle cx="1062" cy="512" r="0.9" opacity="0.45" />
+    <circle cx="1142" cy="410" r="1.2" opacity="0.65"><animate attributeName="opacity" values="0.3;0.85;0.3" dur="4.4s" repeatCount="indefinite" /></circle>
+    <circle cx="1084" cy="276" r="0.8" opacity="0.4" />
+    <circle cx="212" cy="492" r="0.9" opacity="0.4" />
+    <circle cx="972" cy="216" r="1.0" opacity="0.55" />
+    <circle cx="248" cy="204" r="0.8" opacity="0.35" />
+    <circle cx="956" cy="542" r="0.8" opacity="0.4" />
+  </g>
+
+  <!-- Solar System Centered at (600, 380) -->
+  <g transform="translate(600, 380)">
+
+    <!-- Planetary Orbits -->
+    <g fill="none" stroke="#30363d" stroke-width="0.9" opacity="0.65">
+      <circle r="62" />
+      <circle r="86" />
+      <circle r="118" />
+      <circle r="150" />
+      <circle r="222" />
+      <circle r="274" />
+      <circle r="318" />
+      <circle r="356" />
+    </g>
+
+    <!-- Sun Outer Glow -->
+    <circle r="72" fill="url(#sun-glow)">
+      <animate attributeName="r" values="68;76;68" dur="5s" repeatCount="indefinite" />
+    </circle>
+    <!-- Sun Core -->
+    <circle r="32" fill="url(#sun-core)" />
+
+    <!-- Asteroid Belt (between Mars r=150 and Jupiter r=222) -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="110s" repeatCount="indefinite" />
+      <g fill="#6e7681" opacity="0.55">
+        <circle cx="176" cy="0" r="1.1" />
+        <circle cx="168" cy="56" r="0.9" />
+        <circle cx="154" cy="96" r="1.3" />
+        <circle cx="122" cy="136" r="1.0" />
+        <circle cx="74" cy="166" r="0.8" />
+        <circle cx="22" cy="182" r="1.2" />
+        <circle cx="-36" cy="176" r="1.0" />
+        <circle cx="-88" cy="158" r="1.3" />
+        <circle cx="-132" cy="118" r="0.9" />
+        <circle cx="-164" cy="72" r="1.1" />
+        <circle cx="-182" cy="18" r="0.8" />
+        <circle cx="-178" cy="-42" r="1.2" />
+        <circle cx="-152" cy="-94" r="1.0" />
+        <circle cx="-116" cy="-140" r="0.9" />
+        <circle cx="-68" cy="-168" r="1.3" />
+        <circle cx="-14" cy="-180" r="1.0" />
+        <circle cx="44" cy="-174" r="0.8" />
+        <circle cx="96" cy="-154" r="1.2" />
+        <circle cx="140" cy="-114" r="1.0" />
+        <circle cx="166" cy="-64" r="0.9" />
+        <circle cx="184" cy="-16" r="1.1" />
+        <circle cx="110" cy="144" r="0.8" />
+        <circle cx="-54" cy="174" r="1.1" />
+        <circle cx="-146" cy="-64" r="0.8" />
+        <circle cx="62" cy="-164" r="1.0" />
+      </g>
+    </g>
+
+    <!-- 1. Mercury -->
+    <g transform="rotate(28)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6s" repeatCount="indefinite" />
+        <circle cx="62" cy="0" r="3.2" fill="#9ca3af" />
+      </g>
+    </g>
+
+    <!-- 2. Venus -->
+    <g transform="rotate(142)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="10s" repeatCount="indefinite" />
+        <circle cx="86" cy="0" r="5.4" fill="#e6b87d" />
+      </g>
+    </g>
+
+    <!-- 3. Earth + Moon -->
+    <g transform="rotate(255)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="15s" repeatCount="indefinite" />
+        <g transform="translate(118, 0)">
+          <circle cx="0" cy="0" r="6.2" fill="url(#earth-grad)" />
+          <!-- Subtle landmass -->
+          <path d="M -2 -3 Q 1 -4 3 -1 Q 1 2 -2 1 Z" fill="#34d399" opacity="0.65" />
+          <!-- Moon Orbit -->
+          <circle cx="0" cy="0" r="12" fill="none" stroke="#30363d" stroke-width="0.6" opacity="0.6" />
+          <g>
+            <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3.2s" repeatCount="indefinite" />
+            <circle cx="12" cy="0" r="1.8" fill="#d1d5db" />
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <!-- 4. Mars -->
+    <g transform="rotate(320)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="21s" repeatCount="indefinite" />
+        <circle cx="150" cy="0" r="4.6" fill="#e05a47" />
+      </g>
+    </g>
+
+    <!-- 5. Jupiter -->
+    <g transform="rotate(64)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="34s" repeatCount="indefinite" />
+        <g transform="translate(222, 0)">
+          <circle cx="0" cy="0" r="15.5" fill="url(#jupiter-grad)" />
+          <ellipse cx="4" cy="4.5" rx="3.2" ry="1.8" fill="#b45309" opacity="0.7" />
+        </g>
+      </g>
+    </g>
+
+    <!-- 6. Saturn + Rings -->
+    <g transform="rotate(196)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="48s" repeatCount="indefinite" />
+        <g transform="translate(274, 0)">
+          <g transform="rotate(-22)">
+            <ellipse cx="0" cy="0" rx="25" ry="7.2" fill="none" stroke="#c8a96e" stroke-width="2.6" opacity="0.7" />
+            <ellipse cx="0" cy="0" rx="20.5" ry="5.6" fill="none" stroke="#e6c88a" stroke-width="1.4" opacity="0.55" />
+          </g>
+          <circle cx="0" cy="0" r="12.5" fill="url(#saturn-grad)" />
+          <!-- Front ring arc over planet -->
+          <g transform="rotate(-22)">
+            <path d="M -25 0 A 25 7.2 0 0 0 25 0" fill="none" stroke="#d4b475" stroke-width="2.6" opacity="0.85" />
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <!-- 7. Uranus -->
+    <g transform="rotate(110)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="66s" repeatCount="indefinite" />
+        <g transform="translate(318, 0)">
+          <ellipse cx="0" cy="0" rx="13" ry="3.8" fill="none" stroke="#bae6fd" stroke-width="1" opacity="0.45" transform="rotate(75)" />
+          <circle cx="0" cy="0" r="8.5" fill="#7dd3fc" />
+        </g>
+      </g>
+    </g>
+
+    <!-- 8. Neptune -->
+    <g transform="rotate(304)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="85s" repeatCount="indefinite" />
+        <circle cx="356" cy="0" r="8.2" fill="#3b82f6" />
+      </g>
+    </g>
+
+  </g>
+</svg>
