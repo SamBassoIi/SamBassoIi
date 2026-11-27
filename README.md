@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./assets/solar-system.svg" alt="Sistema Solar" width="100%" />
+  <img src="./assets/doom.svg" alt="DOOM" width="100%" />
 </p>
